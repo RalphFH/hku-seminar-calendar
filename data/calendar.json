@@ -265,6 +265,20 @@
       "created": 1796025470302,
       "modified": 1796025470302,
       "sequence": 0
+    },
+    {
+      "id": "188311-0",
+      "title": "Multi-Modal AI for Clinical Precision Oncology",
+      "location": "CB308, Chow Yei Ching Building, The University of Hong Kong",
+      "url": "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/",
+      "start": 1796610600000,
+      "end": 1796614200000,
+      "category": "",
+      "status": "CONFIRMED",
+      "note": "",
+      "created": 1796073354684,
+      "modified": 1796073354684,
+      "sequence": 0
     }
   ],
   "issues": [
@@ -297,19 +311,20 @@
     "https://www.cs.hku.hk/events/beyond-the-lab-reality-meets-edge-and-embedded-intelligence/": 1794269609450,
     "https://www.cs.hku.hk/events/streaming-condorcet-voting-preference-aggregation-with-limited-memory/": 1793600291956,
     "https://www.cs.hku.hk/events/cds-distinguished-lecture-series-shaw-prize-laureate-talk-to-diffuse-or-not-one-step-generative-modeling-via-wasserstein-gradient-flows/": 1796025470302,
-    "https://www.cs.hku.hk/events/cds-research-integrity-in-digital-footprint-research-interactive-case-discussions/": 1796025470302,
+    "https://www.cs.hku.hk/events/cds-research-integrity-in-digital-footprint-research-interactive-case-discussions/": 1796073354684,
     "https://www.cs.hku.hk/events/cds-research-integrity-in-data-driven-health-research/": 1796025470302,
-    "https://www.cs.hku.hk/events/the-evolution-of-industrial-recommender-systems-trends-practices-and-future-opportunities/": 1796025470302,
-    "https://www.cs.hku.hk/events/from-eye-imaging-to-whole-body-health-ai-oculomics-and-digital-biomarkers-for-precision-medicine/": 1796025470302,
+    "https://www.cs.hku.hk/events/the-evolution-of-industrial-recommender-systems-trends-practices-and-future-opportunities/": 1796073354684,
+    "https://www.cs.hku.hk/events/from-eye-imaging-to-whole-body-health-ai-oculomics-and-digital-biomarkers-for-precision-medicine/": 1796073354684,
     "https://www.cs.hku.hk/events/understanding-llms-through-ideas-from-theoretical-quantum-physics/": 1794886974685,
-    "https://www.cs.hku.hk/events/when-intelligence-becomes-a-threat-recent-security-incidents-and-the-role-of-ai-agents/": 1796025470302,
-    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1796025470302,
-    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1796025470302,
-    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1796025470302,
-    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1796025470302
+    "https://www.cs.hku.hk/events/when-intelligence-becomes-a-threat-recent-security-incidents-and-the-role-of-ai-agents/": 1796073354684,
+    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1796073354684,
+    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1796073354684,
+    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1796073354684,
+    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1796073354684,
+    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1796073354684
   },
-  "updatedAt": 1796025470302,
-  "attemptedAt": 1796025470302,
+  "updatedAt": 1796073354684,
+  "attemptedAt": 1796073354684,
   "error": "",
   "warning": "",
   "collectorTransport": "Direct HTTPS"
