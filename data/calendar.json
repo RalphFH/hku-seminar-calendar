@@ -257,14 +257,14 @@
       "title": "Lower Bounds on Tree Covers",
       "location": "CB308, Chow Yei Ching Building, The University of Hong Kong",
       "url": "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/",
-      "start": 1797402600000,
-      "end": 1797406200000,
+      "start": 1797400800000,
+      "end": 1797404400000,
       "category": "",
       "status": "CONFIRMED",
       "note": "",
       "created": 1796025470302,
-      "modified": 1796025470302,
-      "sequence": 0
+      "modified": 1796296874240,
+      "sequence": 1
     },
     {
       "id": "188311-0",
@@ -279,6 +279,20 @@
       "created": 1796073354684,
       "modified": 1796121825193,
       "sequence": 1
+    },
+    {
+      "id": "188321-0",
+      "title": "Time-varying Generalized Network Autoregressions",
+      "location": "Room 301, Run Run Shaw Building",
+      "url": "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/",
+      "start": 1797388200000,
+      "end": 1797391800000,
+      "category": "",
+      "status": "CONFIRMED",
+      "note": "",
+      "created": 1796296874240,
+      "modified": 1796296874240,
+      "sequence": 0
     }
   ],
   "issues": [
@@ -317,14 +331,15 @@
     "https://www.cs.hku.hk/events/from-eye-imaging-to-whole-body-health-ai-oculomics-and-digital-biomarkers-for-precision-medicine/": 1796073354684,
     "https://www.cs.hku.hk/events/understanding-llms-through-ideas-from-theoretical-quantum-physics/": 1794886974685,
     "https://www.cs.hku.hk/events/when-intelligence-becomes-a-threat-recent-security-incidents-and-the-role-of-ai-agents/": 1796073354684,
-    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1796201408557,
-    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1796201408557,
-    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1796201408557,
-    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1796201408557,
-    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1796201408557
+    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1796296874240,
+    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1796296874240,
+    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1796296874240,
+    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1796296874240,
+    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1796296874240,
+    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1796296874240
   },
-  "updatedAt": 1796201408557,
-  "attemptedAt": 1796201408557,
+  "updatedAt": 1796296874240,
+  "attemptedAt": 1796296874240,
   "error": "",
   "warning": "部分官网详情暂时不可用：ParseError",
   "collectorTransport": "Direct HTTPS"
