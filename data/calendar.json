@@ -331,16 +331,16 @@
     "https://www.cs.hku.hk/events/from-eye-imaging-to-whole-body-health-ai-oculomics-and-digital-biomarkers-for-precision-medicine/": 1796073354684,
     "https://www.cs.hku.hk/events/understanding-llms-through-ideas-from-theoretical-quantum-physics/": 1794886974685,
     "https://www.cs.hku.hk/events/when-intelligence-becomes-a-threat-recent-security-incidents-and-the-role-of-ai-agents/": 1796073354684,
-    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1796370507751,
-    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1796370507751,
-    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1796370507751,
-    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1796370507751,
-    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1796370507751,
-    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1796370507751
+    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1796403219002,
+    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1796403219002,
+    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1796403219002,
+    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1796403219002,
+    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1796403219002,
+    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1796403219002
   },
-  "updatedAt": 1796370507751,
-  "attemptedAt": 1796370507751,
+  "updatedAt": 1796403219002,
+  "attemptedAt": 1796403219002,
   "error": "",
   "warning": "部分官网详情暂时不可用：ParseError",
-  "collectorTransport": "Direct HTTPS"
+  "collectorTransport": "Jina Reader public HTML fallback"
 }
