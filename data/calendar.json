@@ -269,16 +269,16 @@
     {
       "id": "188311-0",
       "title": "Multi-Modal AI for Clinical Precision Oncology",
-      "location": "Innovation Wing Two, G/F, Run Run Shaw Building, HKU",
+      "location": "CB308, Chow Yei Ching Building, The University of Hong Kong",
       "url": "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/",
-      "start": 1796610600000,
-      "end": 1796614200000,
+      "start": 1796632200000,
+      "end": 1796635800000,
       "category": "",
       "status": "CONFIRMED",
       "note": "",
       "created": 1796073354684,
-      "modified": 1796121825193,
-      "sequence": 1
+      "modified": 1796629891046,
+      "sequence": 2
     },
     {
       "id": "188321-0",
@@ -331,15 +331,15 @@
     "https://www.cs.hku.hk/events/from-eye-imaging-to-whole-body-health-ai-oculomics-and-digital-biomarkers-for-precision-medicine/": 1796073354684,
     "https://www.cs.hku.hk/events/understanding-llms-through-ideas-from-theoretical-quantum-physics/": 1794886974685,
     "https://www.cs.hku.hk/events/when-intelligence-becomes-a-threat-recent-security-incidents-and-the-role-of-ai-agents/": 1796073354684,
-    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1796598905410,
-    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1796598905410,
-    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1796598905410,
-    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1796598905410,
-    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1796598905410,
-    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1796598905410
+    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1796629891046,
+    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1796629891046,
+    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1796629891046,
+    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1796629891046,
+    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1796629891046,
+    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1796629891046
   },
-  "updatedAt": 1796598905410,
-  "attemptedAt": 1796598905410,
+  "updatedAt": 1796629891046,
+  "attemptedAt": 1796629891046,
   "error": "",
   "warning": "部分官网详情暂时不可用：ParseError",
   "collectorTransport": "Direct HTTPS"
