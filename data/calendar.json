@@ -323,6 +323,13 @@
       "url": "https://www.cs.hku.hk/events/cds-research-integrity-in-data-driven-health-research/",
       "start": 1794798000000,
       "reason": "官网结束时间早于或等于开始时间，待核实"
+    },
+    {
+      "id": "188344-0",
+      "title": "Just-in-Time Physics Adaptation: Regime-Adaptive PINNs",
+      "url": "https://www.cs.hku.hk/events/just-in-time-physics-adaptation-regime-adaptive-pinns/",
+      "start": 1797476400000,
+      "reason": "官网结束时间早于或等于开始时间，待核实"
     }
   ],
   "schema": 1,
@@ -345,16 +352,17 @@
     "https://www.cs.hku.hk/events/from-eye-imaging-to-whole-body-health-ai-oculomics-and-digital-biomarkers-for-precision-medicine/": 1796073354684,
     "https://www.cs.hku.hk/events/understanding-llms-through-ideas-from-theoretical-quantum-physics/": 1794886974685,
     "https://www.cs.hku.hk/events/when-intelligence-becomes-a-threat-recent-security-incidents-and-the-role-of-ai-agents/": 1796073354684,
-    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1797234151016,
-    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1797234151016,
-    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1797234151016,
-    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1797234151016,
-    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1797234151016,
-    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1797234151016,
-    "https://www.cs.hku.hk/events/what-is-theoretical-computational-neuroscience/": 1797234151016
+    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1797310626666,
+    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1797310626666,
+    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1797310626666,
+    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1797310626666,
+    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1797310626666,
+    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1797310626666,
+    "https://www.cs.hku.hk/events/what-is-theoretical-computational-neuroscience/": 1797310626666,
+    "https://www.cs.hku.hk/events/just-in-time-physics-adaptation-regime-adaptive-pinns/": 1797310626666
   },
-  "updatedAt": 1797234151016,
-  "attemptedAt": 1797234151016,
+  "updatedAt": 1797310626666,
+  "attemptedAt": 1797310626666,
   "error": "",
   "warning": "部分官网详情暂时不可用：ParseError",
   "collectorTransport": "Direct HTTPS"
