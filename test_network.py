@@ -21,17 +21,40 @@ class DownloadTests(unittest.TestCase):
         return urllib.error.URLError(
             ssl.SSLCertVerificationError(10, 'certificate has expired'))
 
-    @staticmethod
-    def reader_error(status, headers=None):
-        return urllib.error.HTTPError(
+    def reader_error(self, status, headers=None):
+        error = urllib.error.HTTPError(
             'https://r.jina.ai/'+collect.SOURCE, status,
             'reader request failed', headers, None)
+        self.addCleanup(error.close)
+        return error
 
     @staticmethod
     def response():
         response = MagicMock()
+        response.__enter__.return_value.geturl.return_value = collect.SOURCE
         response.__enter__.return_value.read.return_value = b'<html>public event content</html>'
         return response
+
+    def test_origin_timeout_retries_once_before_reader(self):
+        for error in (TimeoutError(), urllib.error.URLError(TimeoutError())):
+            with self.subTest(error=error), patch.object(
+                    collect.urllib.request, 'urlopen', side_effect=[error, self.response()]
+            ) as request, patch.object(collect.time, 'sleep') as sleep:
+                self.assertEqual(collect.download(collect.SOURCE), b'<html>public event content</html>')
+                self.assertEqual([c.args[0].full_url for c in request.call_args_list],
+                                 [collect.SOURCE, collect.SOURCE])
+                sleep.assert_called_once_with(2)
+                self.assertFalse(collect.USED_READER)
+
+    def test_repeated_origin_timeout_falls_back_to_reader(self):
+        with patch.object(collect.urllib.request, 'urlopen', side_effect=[
+                urllib.error.URLError(TimeoutError()), TimeoutError(),
+                self.response()]) as request, patch.object(collect.time, 'sleep') as sleep:
+            self.assertEqual(collect.download(collect.SOURCE), b'<html>public event content</html>')
+        self.assertEqual([c.args[0].full_url for c in request.call_args_list],
+                         [collect.SOURCE, collect.SOURCE, 'https://r.jina.ai/'+collect.SOURCE])
+        sleep.assert_called_once_with(2)
+        self.assertTrue(collect.USED_READER)
 
     def test_expired_origin_and_reader_422_recover_without_weakening_tls(self):
         with patch.object(collect.urllib.request, 'urlopen', side_effect=[
@@ -74,20 +97,25 @@ class DownloadTests(unittest.TestCase):
         sleep.assert_not_called()
 
     def test_exhausted_retries_preserve_last_successful_snapshot(self):
+        self.check_snapshot_preserved([self.expired_certificate()], [2, 4])
+
+    def test_exhausted_timeout_and_reader_retries_preserve_snapshot(self):
+        self.check_snapshot_preserved([urllib.error.URLError(TimeoutError()), TimeoutError()], [2, 2, 4])
+
+    def check_snapshot_preserved(self, origin_errors, delays):
         previous = json.dumps({'updatedAt': 1793754892929, 'records': [{'id': 'kept'}]})+'\n'
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)/'calendar.json'
             output.write_text(previous)
-            with patch.object(collect.urllib.request, 'urlopen', side_effect=[
-                    self.expired_certificate(), self.reader_error(422),
-                    self.reader_error(503), self.reader_error(422)]) as request, \
+            errors = origin_errors + [self.reader_error(code) for code in (422, 503, 422)]
+            with patch.object(collect.urllib.request, 'urlopen', side_effect=errors) as request, \
                     patch.object(collect.time, 'sleep') as sleep:
                 with self.assertRaises(urllib.error.HTTPError):
                     collect.collect(output)
             self.assertEqual(output.read_text(), previous)
             self.assertFalse(output.with_suffix('.tmp').exists())
-            self.assertEqual(request.call_count, 4)
-            self.assertEqual([call.args[0] for call in sleep.call_args_list], [2, 4])
+            self.assertEqual(request.call_count, len(errors))
+            self.assertEqual([call.args[0] for call in sleep.call_args_list], delays)
 
 
 if __name__ == '__main__':
