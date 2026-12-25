@@ -307,6 +307,20 @@
       "created": 1796715330204,
       "modified": 1796715330204,
       "sequence": 0
+    },
+    {
+      "id": "188353-0",
+      "title": "From Bench to Business: Generative AI–Powered Clinical Imaging Applications in Image Acceleration, Enhancement, Synthesis, and Low-Dose Imaging",
+      "location": "CB308, Chow Yei Ching Building, The University of Hong Kong",
+      "url": "https://www.cs.hku.hk/events/from-bench-to-business-generative-ai-powered-clinical-imaging-applications-in-image-acceleration-enhancement-synthesis-and-low-dose-imaging-2/",
+      "start": 1799289000000,
+      "end": 1799292600000,
+      "category": "",
+      "status": "CONFIRMED",
+      "note": "",
+      "created": 1798238704876,
+      "modified": 1798238704876,
+      "sequence": 0
     }
   ],
   "issues": [
@@ -359,19 +373,20 @@
     "https://www.cs.hku.hk/events/from-eye-imaging-to-whole-body-health-ai-oculomics-and-digital-biomarkers-for-precision-medicine/": 1796073354684,
     "https://www.cs.hku.hk/events/understanding-llms-through-ideas-from-theoretical-quantum-physics/": 1794886974685,
     "https://www.cs.hku.hk/events/when-intelligence-becomes-a-threat-recent-security-incidents-and-the-role-of-ai-agents/": 1796073354684,
-    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1798193755076,
-    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1798193755076,
-    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1798193755076,
-    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1798193755076,
-    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1798193755076,
-    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1798193755076,
-    "https://www.cs.hku.hk/events/what-is-theoretical-computational-neuroscience/": 1798193755076,
-    "https://www.cs.hku.hk/events/just-in-time-physics-adaptation-regime-adaptive-pinns/": 1798193755076,
-    "https://www.cs.hku.hk/events/from-bench-to-business-generative-ai-powered-clinical-imaging-applications-in-image-acceleration-enhancement-synthesis-and-low-dose-imaging/": 1798193755076
+    "https://www.cs.hku.hk/events/harnessing-higher-order-networks-to-trace-the-development-of-doctrine/": 1798238704876,
+    "https://www.cs.hku.hk/events/beyond-pathology-foundation-modelsvirtual-spatial-omics-and-agentic-ai-for-pathology/": 1798238704876,
+    "https://www.cs.hku.hk/events/towards-dependable-latency-sensitive-systems-with-timeliness-and-security/": 1798238704876,
+    "https://www.cs.hku.hk/events/lower-bounds-on-tree-covers/": 1798238704876,
+    "https://www.cs.hku.hk/events/multi-modal-ai-for-clinical-precision-oncology/": 1798238704876,
+    "https://www.cs.hku.hk/events/time-varying-generalized-network-autoregressions/": 1798238704876,
+    "https://www.cs.hku.hk/events/what-is-theoretical-computational-neuroscience/": 1798238704876,
+    "https://www.cs.hku.hk/events/just-in-time-physics-adaptation-regime-adaptive-pinns/": 1798238704876,
+    "https://www.cs.hku.hk/events/from-bench-to-business-generative-ai-powered-clinical-imaging-applications-in-image-acceleration-enhancement-synthesis-and-low-dose-imaging/": 1798238704876,
+    "https://www.cs.hku.hk/events/from-bench-to-business-generative-ai-powered-clinical-imaging-applications-in-image-acceleration-enhancement-synthesis-and-low-dose-imaging-2/": 1798238704876
   },
-  "updatedAt": 1798193755076,
-  "attemptedAt": 1798193755076,
+  "updatedAt": 1798238704876,
+  "attemptedAt": 1798238704876,
   "error": "",
-  "warning": "部分官网详情暂时不可用：ParseError",
+  "warning": "",
   "collectorTransport": "Direct HTTPS"
 }
