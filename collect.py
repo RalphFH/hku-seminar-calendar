@@ -78,11 +78,39 @@ def parse_cards(html):
             unique[record['id']] = record
     return list(unique.values())
 
+def parse_feed(data):
+    try:
+        return ET.fromstring(data)
+    except ET.ParseError as parse_error:
+        # A stray U+0002 in an HKU article broke discovery for the entire feed.
+        # Repair only UTF-8 XML, preserving tabs, newlines and carriage returns.
+        try:
+            text = data.decode('utf-8-sig')
+        except UnicodeDecodeError:
+            raise parse_error
+        encoding = re.match(r"""<\?xml\s+[^?]*encoding\s*=\s*['"]([^'"]+)['"]""", text, re.I)
+        if text.startswith(('<\0', '\0<')) or (encoding and encoding[1].lower() not in ('utf-8', 'utf8')):
+            raise
+        cleaned = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', text)
+        if cleaned == text:
+            raise
+        return ET.fromstring(cleaned)
+
+def open_origin(request):
+    try:
+        return urllib.request.urlopen(request, timeout=15)
+    except (urllib.error.URLError, TimeoutError) as error:
+        if not isinstance(getattr(error, 'reason', error), TimeoutError):
+            raise
+        print('Origin timeout, retrying once in 2 seconds:', request.selector)
+        time.sleep(2)
+        return urllib.request.urlopen(request, timeout=15)
+
 def download(url):
     global USED_READER
     request = urllib.request.Request(url, headers={'User-Agent': 'HKU-Seminar-Calendar/1.0 (public event subscription)', 'Accept': 'text/html,application/rss+xml'})
     try:
-        with urllib.request.urlopen(request, timeout=15) as response:
+        with open_origin(request) as response:
             final = urllib.parse.urlsplit(response.geturl())
             if final.scheme != 'https' or final.netloc != 'www.cs.hku.hk':
                 raise ValueError('Unexpected upstream redirect')
@@ -157,7 +185,7 @@ def collect(output, fixture=None):
     checked.update({url: now for url in listed})
     if not fixture:
         try:
-            root = ET.fromstring(download(SOURCE+'feed/'))
+            root = parse_feed(download(SOURCE+'feed/'))
             links = list(dict.fromkeys(filter(None, (source_url(node.text) for node in root.findall('./channel/item/link')))))[:20]
             candidates = sorted((url for url in links if url not in listed and now-checked.get(url, 0) >= 6*3600000), key=lambda url: checked.get(url, 0))[:4]
             for url in candidates:
